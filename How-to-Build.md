@@ -1,15 +1,15 @@
 ## Git Clone
 
-まずはリポジトリをローカルに落としてきます。
+まずはHonokaのリポジトリをローカル上にクローンします。
 
 ```
 % git clone https://github.com/windyakin/Honoka.git
 % cd Honoka
 ```
 
-## Install Program and Library
+## Install Program and Package
 
-ビルド環境を使用するためには以下のプログラムとライブラリが必要です。なお説明の際に記述しているバージョンはこのページを執筆している時点(2015年11月)の安定版・最新版のバージョンです。
+ビルド環境を使用するためには以下のプログラムとパッケージが必要です。なお説明の際に記述しているバージョンはこのページを執筆している時点(2015年11月)の安定版・最新版のバージョンです。
 
  * Node.js
    * Grunt
@@ -56,7 +56,7 @@ Node.js はリリース間隔が短いため、インストーラからインス
 
  * [Grunt](http://gruntjs.com/)
 
-タスクランナーには Grunt を使用しています。 Grunt そのものが npm を通じて配信されているので、 ``package.json`` にもインストールをするように記述してありますが、ここではコマンドラインから直接利用できるようにするために ``-g`` オプションを指定してインストールを行います。
+タスクランナーには Grunt を使用しています。 Grunt そのものが npm を通じて配信されているので、 ``package.json`` にもインストールをするように記述してありますが、ここではコマンドラインから直接利用できるようにするために、別途 ``-g`` オプションを指定しインストールを行います。
 
 ```
 % npm install -g grunt-cli
@@ -99,9 +99,7 @@ OS Xやその他Unix/Linux系OSを使用している場合には、Rubyのバー
 
 #### Bundlerのインストール
 
-Rubyのパッケージ管理システムは [RubyGems](https://rubygems.org/) ですが、プロジェクトごとに異なるバージョンのパッケージを利用したい場合に色々な不都合が生じます。そこで、パッケージの管理には [Bundler](http://bundler.io/) というものを使用します。
-
-とはいえ Bundler 本体は RubyGems を使ってインストールします。
+Rubyのパッケージ管理システムは [RubyGems](https://rubygems.org/) ですが、プロジェクトごとに異なるバージョンのパッケージを利用したい場合に色々な不都合が生じます。そこで、パッケージの管理には [Bundler](http://bundler.io/) を使用します。 Bundler 本体は RubyGems を使ってインストールします。
 
 ```
 % gem --version
@@ -119,10 +117,34 @@ Bundler をインストールしたら各種パッケージをインストール
 % bundle install --path vendor/bundle
 ```
 
-これで ``vendor/bundle/`` 以下にインストールされます。 Bundler を使ってインストールしたコマンドは ``bundle exec [***]`` で使用することができるはずです。試しにSassコンパイラを起動してみましょう。
+これで ``vendor/bundle/`` 以下に必要なRubyのパッケージ類がインストールされます。 Bundler を使ってインストールしたパッケージは ``bundle exec [***]`` で使用することができるはずです。
+
+ここでは試しにSassコンパイラを起動してみましょう。
 
 ```
 % bundle exec sass --version
 Sass 3.4.19 (Selective Steve)
 ```
 
+これで一通り必要なプログラムとパッケージが揃いました。
+
+## Build
+
+それでは早速Honokaをビルドしてみることにしましょう。
+
+ビルドに関する一連の流れは Grunt によって定義されています。ビルドするための Grunt タスクは以下になります。
+
+```
+% grunt build
+```
+
+実行するとなんやかんやとメッセージが出てきます。途中でエラーがなければビルド完了です。生成されたCSSは ``dist/css/`` 以下に出力されます。
+
+### 出力されるファイル
+
+ * ``bootstrap.css``
+   * SCSSファイルからビルドされたCSS
+ * ``bootstrap.min.css``
+   * ``bootstrap.css`` からインデントなどを削り、ファイルサイズを圧縮したCSS
+
+また、ビルドタスクでは本家Bootstrapから、フォントファイルやJavaScriptファイルなども取得し、それぞれ ``dist/fonts/`` と ``dist/js/`` 以下にコピーされるようになっています。実際の運用の際にはこれらのファイルもサーバー上にアップロードしてください。
