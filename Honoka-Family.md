@@ -2,9 +2,9 @@ HonokaをForkしたテーマ
 
 #### Table of Contents
 
- * [Umi](#Umi)
- * [Nico](#Nico)
- * [Frandre](#Frandre)
+ * [Umi](#umi)
+ * [Nico](#nico)
+ * [Frandre](#frandre)
 
 
 ## Umi
