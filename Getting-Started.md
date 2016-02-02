@@ -34,7 +34,7 @@ honoka/
 
 #### 注意
 
-Honoka で英字フォントとして指定しているフォント [Open Sans](https://www.google.com/fonts/specimen/Open+Sans) は Google Fonts を使って読み込んでいます。インターネット環境がない場合などではフォントが読み込めず、インターネット環境と異なる場合があります。
+Honoka で英字フォントとして指定しているフォント [Open Sans](https://www.google.com/fonts/specimen/Open+Sans) は Google Fonts を使ってウェブフォントとして読み込んでいます。インターネット接続がない環境ではフォントが読み込めず、表示結果が異なる可能性があります。
 
 
 ### CDN
@@ -92,8 +92,6 @@ Honoka は Bootstrap のテーマにしか過ぎません。そのため基本�
    * Bootstrapで使用できるコンポーネント
  * [JavaScript](http://getbootstrap.com/javascript/)
    * JavaScriptを使用したコンポーネント
-
-
  * [とほほのBootstrap入門](http://www.tohoho-web.com/ex/bootstrap.html)
    * 日本語で解説
 
