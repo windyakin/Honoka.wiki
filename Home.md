@@ -13,6 +13,6 @@ Honokaのビルド方法
 HonokaのForkテーマ一覧
 
 
-### How to Import
+### [Getting Started](Getting Started)
 
-Honokaをあなたのプロジェクトで読み込む方法
+Honokaをあなたのプロジェクトで読み込む方法や基本的な使い方
