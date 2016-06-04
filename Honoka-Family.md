@@ -59,3 +59,20 @@ HonokaをForkしたテーマ
 
  * [GitHub Repository](https://github.com/sairoutine/Frandre)
  * [【後編】Bootstrap テーマ Honoka を fork してみる - まるまるこふこふ](http://sairoutine.hatenablog.com/entry/2015/12/21/225025)
+
+## Rin
+
+[http://rinhoshizo.la/](http://rinhoshizo.la/)
+
+[![Rin](images/rin.png)](http://rinhoshizo.la/)
+
+"Rin"は"Honoka"をベースにしたBootstrapテーマです。
+
+### Author
+
+ * [らりょす(id:raryosu)](https://github.com/raryosu)
+
+### Link
+
+ * [GitHub Repository](https://github.com/raryosu/Rin)
+
