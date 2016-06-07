@@ -60,6 +60,7 @@ HonokaをForkしたテーマ
  * [GitHub Repository](https://github.com/sairoutine/Frandre)
  * [【後編】Bootstrap テーマ Honoka を fork してみる - まるまるこふこふ](http://sairoutine.hatenablog.com/entry/2015/12/21/225025)
 
+
 ## Rin
 
 [http://rinhoshizo.la/](http://rinhoshizo.la/)
@@ -75,4 +76,5 @@ HonokaをForkしたテーマ
 ### Link
 
  * [GitHub Repository](https://github.com/raryosu/Rin)
+ * [Bootstrapのテーマ"Rin"を作った (Based on Honoka) - らりょすの日記](http://raryosu.hatenablog.com/entry/rin)
 
