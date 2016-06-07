@@ -5,7 +5,7 @@ HonokaをForkしたテーマ
  * [Umi](#umi)
  * [Nico](#nico)
  * [Frandre](#frandre)
- * [Rin](#Rin)
+ * [Rin](#rin)
 
 
 ## Umi
